@@ -1,0 +1,7 @@
+{
+    "versionCode":  10000,
+    "versionName":  "1.0.0",
+    "apkUrl":  "https://github.com/ppcciiss2-ux/wakeup-alarm-updates/releases/download/android-1.0.0/WakeUpAlarm-1.0.0.apk",
+    "sha256":  "64DB4AD1DB300D0C69BADB478331B41BABA9F5E9B73B3375CD63446AA95AF4B8",
+    "notes":  "WakeUp Alarm 1.0.0 첫 정식 릴리즈 (알람 신뢰성 전면 개선 및 수동 업데이트 추가)"
+}
